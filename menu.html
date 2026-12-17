@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gulabi Courtyard Café | Luxury Café in Jaipur | Home</title>
+    <title>Gulabi Courtyard Cafe | Luxury Cafe in Jaipur | Menu</title>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
@@ -17,26 +17,25 @@
         }
     </style>
 
-    <!-- <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/4.0.0/uicons-regular-rounded/css/uicons-regular-rounded.css"> -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css">
-
 
 </head>
 
 <body class="font-body">
 
+    <!-- Header -->
     <header class="z-50 border-b border-[#F2E4DE] bg-white shadow-xl">
 
         <div
             class="mx-auto flex min-h-[90px] max-w-[1366px] items-center justify-between gap-5 px-5 py-3 lg:px-10 lg:py-0">
 
             <a href="index.html">
-                <img src="assets/images/branding/gulabi-courtyard-logo.png" alt="Gulabi Courtyard Café"
+                <img src="assets/images/branding/gulabi-courtyard-logo.png" alt="Gulabi Courtyard Cafe"
                     class="h-auto w-40 sm:w-[210px]">
             </a>
 
             <nav class="hidden lg:block">
-                <ul class="flex items-center gap-2 font-body text-[14px] font-bold text-[#48221C] ">
+                <ul class="flex items-center gap-2 font-body text-[14px] font-bold text-[#48221C]">
                     <li>
                         <a href="index.html" class="block rounded-lg px-4 py-2 hover:text-[#BD1050]">Home</a>
                     </li>
@@ -47,7 +46,7 @@
                         <a href="gallery.html" class="block rounded-lg px-4 py-2 hover:text-[#BD1050]">Gallery</a>
                     </li>
                     <li>
-                        <a href="about.html" class="block rounded-lg px-4 py-2 hover:text-[#BD1050]]">About</a>
+                        <a href="about.html" class="block rounded-lg px-4 py-2 hover:text-[#BD1050]">About</a>
                     </li>
                     <li>
                         <a href="contact.html" class="block rounded-lg px-4 py-2 hover:text-[#BD1050]">Contact</a>
@@ -63,16 +62,15 @@
             <details class="relative lg:hidden">
                 <summary
                     class="flex list-none items-center justify-center rounded-lg p-2 text-[#48221C] cursor-pointer hover:bg-[#FCE7E7]">
-                    <span class="">
+                    <span>
                         <i class="fa-solid fa-bars-staggered text-[24px]"></i>
                     </span>
                 </summary>
 
                 <nav
-                    class="absolute top-full right-0 mt-3 w-80 max-w-[85vw] rounded-xl border border-[#F2E4DE] bg-white p-3 shadow-md ">
+                    class="absolute top-full right-0 mt-3 w-80 max-w-[85vw] rounded-xl border border-[#F2E4DE] bg-white p-3 shadow-md">
 
-                    <ul
-                        class="flex flex-col gap-1 font-body text-[14px] font-bold text-[#48221C] divide-y-2 divide-gray-200">
+                    <ul class="flex flex-col gap-1 font-body text-[14px] font-bold text-[#48221C] divide-y-2 divide-gray-200">
                         <li>
                             <a href="index.html"
                                 class="block rounded-lg px-4 py-3 hover:bg-[#FCE7E7] hover:text-[#BD1050]">Home</a>
@@ -87,7 +85,6 @@
                         <li>
                             <a href="about.html"
                                 class="block rounded-lg px-4 py-3 hover:bg-[#FCE7E7] hover:text-[#BD1050]">About</a>
-
                         </li>
                         <li>
                             <a href="contact.html"
@@ -105,142 +102,361 @@
         </div>
     </header>
 
-    <section class="mx-auto max-w-[1920px] bg-[#632C21]">
-        <div class="font-heading flex items-center justify-center py-20">
+    <!-- Hero Banner -->
+    <section class="relative overflow-hidden bg-[#632C21]">
+        <div class="absolute inset-0 opacity-10">
+            <img src="assets/images/interior-photographs/gulabi-courtyard-cafe-1.png" alt=""
+                class="h-full w-full object-cover">
+        </div>
+        <div class="relative flex flex-col items-center justify-center py-16 sm:py-20">
 
-            <span class="text-[80px] text-white">
+            <div class="mb-4 flex items-center gap-3">
+                <span class="h-px w-10 bg-[#E84E76]"></span>
+                <span class="font-body text-[12px] font-bold tracking-wider text-white/70">FROM OUR KITCHEN</span>
+                <span class="h-px w-10 bg-[#E84E76]"></span>
+            </div>
+
+            <h1 class="font-heading text-[70px] sm:text-[80px] text-white leading-tight">
                 Menu
-            </span>
+            </h1>
+
+            <p class="mt-2 text-[16px] text-white/70">
+                Freshly made with love, served with a smile
+            </p>
+
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="bg-[#FFF9F5] py-14 md:py-20">
+        <div class="container mx-auto px-5">
+
+            <!-- Beverages -->
+            <div class="mb-14">
+                <div class="mb-8 flex items-center gap-4">
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                    <h2 class="font-heading text-[28px] text-[#632C21] flex items-center gap-3">
+                        <i class="fa-solid fa-mug-hot text-[20px] text-[#BD1050]"></i> Beverages
+                    </h2>
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/cappuccino_2x.png" alt="Cappuccino"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Cappuccino</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹180</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Kadak-Masala-Chai.png" alt="Kadak Masala Chai"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Kadak Masala Chai</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹120</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Cold-Coffee.png" alt="Cold Coffee"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Cold Coffee</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹220</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Mango-Smoothie.png" alt="Mango Smoothie"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Mango Smoothie</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹240</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Snacks & Mains -->
+            <div class="mb-14">
+                <div class="mb-8 flex items-center gap-4">
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                    <h2 class="font-heading text-[28px] text-[#632C21] flex items-center gap-3">
+                        <i class="fa-solid fa-utensils text-[20px] text-[#BD1050]"></i> Snacks & Mains
+                    </h2>
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/masala_sandwich_2x.png" alt="Masala Sandwich"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Masala Sandwich</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹220</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/paneer_tikka_wrap_2x.png" alt="Paneer Tikka Wrap"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Paneer Tikka Wrap</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹240</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Classic-Veg-Burger.png" alt="Classic Veg Burger"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Classic Veg Burger</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹250</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Loaded-Cheese-Nachos.png" alt="Loaded Cheese Nachos"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Loaded Cheese Nachos</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹280</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Veg-Momos.png" alt="Veg Momos"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Veg Momos</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹200</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Peri-Peri-Fries.png" alt="Peri Peri Fries"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Peri Peri Fries</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹180</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div>
+                <div class="mb-8 flex items-center gap-4">
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                    <h2 class="font-heading text-[28px] text-[#632C21] flex items-center gap-3">
+                        <i class="fa-solid fa-cake-candles text-[20px] text-[#BD1050]"></i> Desserts
+                    </h2>
+                    <span class="h-px flex-1 bg-[#F2E4DE]"></span>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/chocolate_brownie_2x.png" alt="Chocolate Brownie"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Chocolate Brownie</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹260</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                    <div class="group flex flex-col items-center rounded-xl bg-white p-4 shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                        <figure class="aspect-[5/4] w-full overflow-hidden rounded-lg">
+                            <img src="assets/images/products/Gulab-Jamun-with-Ice-Cream.png" alt="Gulab Jamun"
+                                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105">
+                        </figure>
+                        <p class="mt-4 font-bold text-[18px] text-[#481711]">Gulab Jamun</p>
+                        <p class="text-[17px] font-semibold text-[#BD1050]">₹280</p>
+                        <a href="#"
+                            class="mt-3 mb-2 inline-flex items-center gap-2 rounded-lg bg-[#075E54] px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-[#054D44]">
+                            <i class="fa-brands fa-whatsapp text-[15px]"></i> Order on WhatsApp
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- WhatsApp CTA Strip -->
+    <section class="bg-[#075E54] py-8">
+        <div class="container mx-auto flex flex-col sm:flex-row items-center justify-center gap-4 px-5 text-center">
+            <p class="text-white text-[17px]">
+                <i class="fa-brands fa-whatsapp text-[20px] mr-1"></i>
+                Can't find what you're looking for? Send us your order directly!
+            </p>
+            <a href="#"
+                class="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 text-[14px] font-bold text-[#075E54] transition-colors hover:bg-[#FCE7E7]">
+                Chat on WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#F2E4DE] bg-[#FFF9F5]">
+
+        <div class="mx-auto max-w-[1366px] px-5 pt-14 pb-8 lg:px-10">
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_2fr_2fr] gap-10">
+
+                <!-- Brand -->
+                <div>
+                    <a href="index.html">
+                        <img src="assets/images/branding/gulabi-courtyard-logo.png" alt="Gulabi Courtyard Cafe"
+                            class="h-auto w-[180px]">
+                    </a>
+                    <p class="mt-4 max-w-[260px] text-[16px] leading-relaxed text-[#7A5F57]">
+                        A cozy cafe in the heart of Jaipur, serving freshly brewed coffee, delicious food and warm Rajasthani hospitality.
+                    </p>
+                    <div class="mt-5 flex items-center gap-4">
+                        <a href="#" aria-label="Instagram"
+                            class="flex h-9 w-9 items-center justify-center rounded-full bg-[#FCE7E7] text-[#BD1050] transition-colors hover:bg-[#BD1050] hover:text-white">
+                            <i class="fa-brands fa-instagram text-[16px]"></i>
+                        </a>
+                        <a href="#" aria-label="Facebook"
+                            class="flex h-9 w-9 items-center justify-center rounded-full bg-[#FCE7E7] text-[#BD1050] transition-colors hover:bg-[#BD1050] hover:text-white">
+                            <i class="fa-brands fa-facebook text-[16px]"></i>
+                        </a>
+                        <a href="#" aria-label="X"
+                            class="flex h-9 w-9 items-center justify-center rounded-full bg-[#FCE7E7] text-[#BD1050] transition-colors hover:bg-[#BD1050] hover:text-white">
+                            <i class="fa-brands fa-x-twitter text-[14px]"></i>
+                        </a>
+                        <a href="#" aria-label="WhatsApp"
+                            class="flex h-9 w-9 items-center justify-center rounded-full bg-[#FCE7E7] text-[#075E54] transition-colors hover:bg-[#075E54] hover:text-white">
+                            <i class="fa-brands fa-whatsapp text-[16px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="mb-4 font-body text-[14px] font-bold uppercase tracking-wider text-[#7A5F57]">Quick Links</h3>
+                    <ul class="flex flex-col gap-3 text-[17px]">
+                        <li><a href="index.html" class="text-[#48221C] transition-colors hover:text-[#BD1050]">Home</a></li>
+                        <li><a href="menu.html" class="text-[#48221C] transition-colors hover:text-[#BD1050]">Menu</a></li>
+                        <li><a href="gallery.html" class="text-[#48221C] transition-colors hover:text-[#BD1050]">Gallery</a></li>
+                        <li><a href="about.html" class="text-[#48221C] transition-colors hover:text-[#BD1050]">About Us</a></li>
+                        <li><a href="contact.html" class="text-[#48221C] transition-colors hover:text-[#BD1050]">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="mb-4 font-body text-[14px] font-bold uppercase tracking-wider text-[#7A5F57]">Contact Us</h3>
+                    <ul class="flex flex-col gap-3 text-[16px] text-[#48221C]">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-[#BD1050]"></i>
+                            <span>Plot No. 18, Rose Heritage Lane,<br>Near Hawa Mahal, Badi Chaupar,<br>Jaipur, Rajasthan – 302002, India</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-[#BD1050]"></i>
+                            <a href="tel:+919876543210" class="transition-colors hover:text-[#BD1050]">+91 98765 43210</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Book Your Event -->
+                <div>
+                    <h3 class="mb-4 font-body text-[14px] font-bold uppercase tracking-wider text-[#7A5F57]">Book Your Event</h3>
+                    <ul class="flex flex-col gap-3 text-[16px] text-[#48221C]">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-[#BD1050]"></i>
+                            <div>
+                                <p class="text-[14px] text-[#7A5F57]">Reception</p>
+                                <a href="tel:+919876543210" class="font-medium transition-colors hover:text-[#BD1050]">+91 98765 43210</a>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-[#BD1050]"></i>
+                            <div>
+                                <p class="text-[14px] text-[#7A5F57]">Hall</p>
+                                <a href="tel:+919123456780" class="font-medium transition-colors hover:text-[#BD1050]">+91 91234 56780</a>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-[#BD1050]"></i>
+                            <div>
+                                <p class="text-[14px] text-[#7A5F57]">Park Area</p>
+                                <a href="tel:+919988776650" class="font-medium transition-colors hover:text-[#BD1050]">+91 99887 76650</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
 
         </div>
 
-    </section>
-
-
-
-    <section class="container-fluid mx-auto py-20">
-
-        <div class="flex items-center gap-3 mb-8">
-
-            <span class="font-heading text-[33px] font-bold text-[#632C21] mx-auto items-center">
-                Our Popular Favourites
-            </span>
-
+        <!-- Bottom Bar -->
+        <div class="bg-[#BD1050] mt-10">
+            <div class="mx-auto flex flex-col items-center gap-2 max-w-[1366px] px-5 py-4 sm:flex-row sm:justify-between lg:px-10">
+                <p class="text-[13px] text-white/80">
+                    &copy; 2026 Gulabi Courtyard Cafe. All rights reserved.
+                </p>
+                <p class="text-[13px] text-white">
+                    Designed with <i class="fa-solid fa-heart text-white"></i> by Misra Raahul
+                </p>
+            </div>
         </div>
 
-        <section
-            class="grid grid-rows-1 md:grid-cols-4 bg-[#FFF9F5] mx-auto min-h-[200px] items-center container gap-6">
-
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/cappuccino_2x.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Cappuccino</p>
-                <p class="text-[18px] mb-4">₹180</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/masala_sandwich_2x.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Masala Sandwich</p>
-                <p class="text-[18px] mb-4">₹220</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/paneer_tikka_wrap_2x.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Paneer Tikka Wrap</p>
-                <p class="text-[18px] mb-4">₹240</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/chocolate_brownie_2x.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Chocolate Brownie</p>
-                <p class="text-[18px] mb-4">₹260</p>
-            </div>
-
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Kadak-Masala-Chai.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]"> Kadak Masala Chai</p>
-                <p class="text-[18px] mb-4">₹120</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Classic-Veg-Burger.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Masala Sandwich</p>
-                <p class="text-[18px] mb-4">₹250</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Loaded-Cheese-Nachos.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Loaded Cheese Nachos</p>
-                <p class="text-[18px] mb-4">₹280</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Veg-Momos.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Veg Momos</p>
-                <p class="text-[18px] mb-4">₹200</p>
-            </div>
-
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Peri-Peri-Fries.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Peri Peri Fries</p>
-                <p class="text-[18px] mb-4">₹180</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Cold-Coffee.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Cold Coffee</p>
-                <p class="text-[18px] mb-4">₹220</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Mango-Smoothie.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Mango Smoothie</p>
-                <p class="text-[18px] mb-4">₹240</p>
-            </div>
-            <div class="flex flex-col items-center justify-center sm:m-0 m-5 rounded-lg shadow-xl">
-                <figure>
-                    <img src="assets/images/products/Gulab-Jamun-with-Ice-Cream.png" alt="">
-                </figure>
-                <p class="mt-4 font-bold text-[20px] text-[#481711]">Gulab Jamun</p>
-                <p class="text-[18px] mb-4">₹280</p>
-            </div>
-
-
-        </section>
-    </section>
-
-
-
-
-
-
-    <footer class="z-50 border-t border-[#6D1C25] bg-white shadow-xl"></footer>
-    <div
-        class="mx-auto flex min-h-[90px] max-w-[1366px] items-center sm:justify-between justify-center gap-5 px-5 py-3 lg:px-10 lg:py-0">
-
-        <a href="index.html">
-            <img src="assets/images/branding/gulabi-courtyard-logo.png" alt="Gulabi Courtyard Café"
-                class="h-auto w-40 sm:w-[210px]">
-        </a>
-
-
-        <span class="font-body text-[18px] text-[#632C21] sm:block hidden">
-            Designed with <i class="fa-solid fa-heart text-red-600"></i> by Misra Raahul
-        </span>
-        </footer>
+    </footer>
 
 </body>
 
